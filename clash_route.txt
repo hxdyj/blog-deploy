@@ -1,0 +1,6 @@
+rancher.baiyangai.com
+registry.baiyangtimes.com
+gitlab.xxjiwu.com
+oa.baiyangai.com
+dev-oa.baiyangai.com
+*.baiyangai.com
